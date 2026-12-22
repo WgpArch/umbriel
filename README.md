@@ -2,7 +2,7 @@
 
 <div align="center">
 
-[![View Documentation](https://img.shields.io/badge/View-Documentation-blue?style=for-the-badge)](https://wgparch.codeberg.page/umbriel/)
+[![View Documentation](https://img.shields.io/badge/View-Documentation-blue?style=for-the-badge)](https://wgparch.github.io/umbriel/)
 
 <img src="https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=arch-linux&logoColor=white" alt="Arch Linux">
 <img src="https://img.shields.io/badge/Wayland-00B4F0?style=for-the-badge&logo=wayland&logoColor=white" alt="Wayland">
@@ -27,7 +27,7 @@ twelve workspaces, native ext-workspace-v1 pills, and seat-blue accents.
 
 ## 📖 Documentation & Installation
 
-For full instructions, keybinds, and Waybar configuration, please visit the **[Official Documentation Website](https://wgparch.codeberg.page/umbriel/)**.
+For full instructions, keybinds, and Waybar configuration, please visit the **[Official Documentation Website](https://wgparch.github.io/umbriel/)**.
 
 ## 📸 Screenshots
 
