@@ -1,0 +1,31 @@
+site_name: Umbriel Dotfiles
+site_url: https://wgparch.codeberg.page/umbriel/
+repo_url: https://codeberg.org/WgpArch/dotfiles
+edit_uri: edit/main/.dotfiles/umbriel/docs/
+
+theme:
+  name: material
+  palette:
+    - scheme: slate
+      primary: blue
+      accent: blue
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - content.code.copy
+
+nav:
+  - Home: index.md
+  - Configuration: config.md
+  - Waybar: waybar.md
+  - Rofi: rofi.md
+  - Screenshots: screenshots.md
+
+markdown_extensions:
+  - pymdownx.highlight
+  - pymdownx.superfences
+  - admonition
+  - attr_list
+
+plugins:
+  - search
